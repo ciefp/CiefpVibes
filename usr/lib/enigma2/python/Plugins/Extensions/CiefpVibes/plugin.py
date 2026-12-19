@@ -425,7 +425,7 @@ config.plugins.ciefpTmpCache.auto_clear = ConfigSelection(default="500", choices
 
 PLUGIN_NAME = "CiefpVibes"
 PLUGIN_DESC = "Jukebox play music locally and online"
-PLUGIN_VERSION = "2.9"
+PLUGIN_VERSION = "3.0"
 PLUGIN_DIR = os.path.dirname(__file__) or "/usr/lib/enigma2/python/Plugins/Extensions/CiefpVibes"
 CACHE_DIR = "/tmp/ciefpvibes_cache"
 os.makedirs(CACHE_DIR, exist_ok=True)
@@ -1867,7 +1867,7 @@ class CiefpVibesMain(Screen):
     
     def scannedDeviceSelected(self, choice):
         if choice:
-            self.lapt
+            self.laptopIPEntered(choice[1])
             
     # === FILE BROWSER METODE ===
     def openFileBrowser(self):
